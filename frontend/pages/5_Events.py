@@ -4,7 +4,6 @@ from datetime import datetime, timedelta, timezone
 import httpx
 import pandas as pd
 import streamlit as st
-
 import ui
 
 API_URL = os.getenv("API_URL", "http://localhost:8000")
